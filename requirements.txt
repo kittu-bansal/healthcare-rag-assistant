@@ -14,5 +14,6 @@ biopython
 pandas
 numpy
 scikit-learn
-pyarrow==14.0.2
+pyarrow
+
 
