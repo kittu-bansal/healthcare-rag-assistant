@@ -1,0 +1,23 @@
+# --extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+torchaudio
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
+chromadb
+langchain-chroma
+sentence-transformers
+pypdf
+python-dotenv
+streamlit
+biopython
+ragas
+pandas
+numpy     
+matplotlib
+scikit-learn
+pytest
+pyarrow 
